@@ -1,0 +1,17 @@
+[Unit]
+Description=Makro Soft Web App
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/var/www/makro-soft-webapp
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+ExecStart=/usr/bin/node /var/www/makro-soft-webapp/server.js
+Restart=always
+RestartSec=3
+User=www-data
+Group=www-data
+
+[Install]
+WantedBy=multi-user.target

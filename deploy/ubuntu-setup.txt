@@ -1,0 +1,19 @@
+Ubuntu quick setup
+
+1. Install Node.js 22 and Nginx.
+2. Copy the project to /var/www/makro-soft-webapp
+3. Start once for a quick check:
+   cd /var/www/makro-soft-webapp
+   bash start.sh
+4. Stop it and install the service:
+   sudo cp deploy/makro-soft-webapp.service /etc/systemd/system/
+   sudo systemctl daemon-reload
+   sudo systemctl enable makro-soft-webapp
+   sudo systemctl start makro-soft-webapp
+5. Add the Nginx config:
+   sudo cp deploy/nginx.conf /etc/nginx/sites-available/makro-soft-webapp
+   sudo nano /etc/nginx/sites-available/makro-soft-webapp
+   sudo ln -s /etc/nginx/sites-available/makro-soft-webapp /etc/nginx/sites-enabled/makro-soft-webapp
+   sudo nginx -t
+   sudo systemctl reload nginx
+6. After the domain points to the server, add HTTPS with Certbot.
