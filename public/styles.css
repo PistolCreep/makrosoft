@@ -29,6 +29,16 @@ h1, h2, h3 { margin: 0 0 12px; line-height: 1.2; }
 .public-header { position: sticky; top: 0; z-index: 40; backdrop-filter: blur(18px); background: rgba(255,255,255,0.82); border-bottom: 1px solid rgba(226,232,240,0.9); }
 .header-row { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .logo { font-size: 1.05rem; font-weight: 800; letter-spacing: 0.04em; }
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-image {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
 .public-nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .hero { position: relative; isolation: isolate; overflow: hidden; padding: 72px 0 132px; background: #0f172a; }
 .hero-grid { display: grid; grid-template-columns: 1.35fr 0.9fr; gap: 28px; align-items: center; }

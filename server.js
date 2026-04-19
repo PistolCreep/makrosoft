@@ -373,7 +373,13 @@ function publicHeader() {
   return `
   <header class="public-header">
     <div class="container header-row">
-      <a class="logo" href="/">Макро Софт</a>
+      <a class="logo" href="/">
+  <img
+    src="https://static.tildacdn.com/tild6466-6136-4437-b663-616566346561/_.jpg"
+    alt="Макро Софт"
+    class="logo-image"
+  />
+</a>
       <nav class="public-nav">
         <a href="#about">О компании</a>
         <a href="#services">Услуги</a>
